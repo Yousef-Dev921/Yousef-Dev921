@@ -45,3 +45,11 @@ langs   = ["PHP", "TypeScript", "Go"]
 [desktop]
 stack   = ["C#", ".NET", "Rust"]
 ```
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yousef-Dev921/Yousef-Dev921/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yousef-Dev921/Yousef-Dev921/output/snake-light.svg">
+  <img src="https://raw.githubusercontent.com/Yousef-Dev921/Yousef-Dev921/output/snake-dark.svg" width="100%" alt="Contribution graph being eaten by a snake">
+</picture>
