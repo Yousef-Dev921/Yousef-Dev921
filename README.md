@@ -8,45 +8,40 @@
 
 ## About
 
-I'm Yousef.
+I'm Yousef, from Saudi Arabia. I research the security of Apple platforms (iOS and macOS) and I build software, from internal systems for organizations to open source tools of my own, many of them Arabic-first.
 
-- **Research:** I hunt for security vulnerabilities
-- **Build:** internal systems and document tools for organizations, and products of my own
+## Security research
 
-## Findings
+<img src="assets/finding-cve.svg" width="100%" alt="CVE-2026-132431: an Apple iOS vulnerability reported to Apple Product Security. Fix in progress, details withheld until a fix ships.">
 
-<a href="https://github.com/Yousef-Dev921/AppleEXR-DataWindow-PoC"><img src="assets/finding-exr.svg" width="100%" alt="libAppleEXR: a 384-byte EXR commits about 1.85 GiB and hangs Quick Look. macOS 26.5, still reproduces on 27.0.1. Reported to Apple Product Security, closed as non-security."></a>
+<a href="https://github.com/Yousef-Dev921/Coretrust-IOS-History"><img src="assets/tool-coretrust.svg" width="100%" alt="Coretrust-IOS-History: a report on how TrollStore bypassed AMFI and CoreTrust for permanent sideloading, in English and Arabic"></a>
 
-<a href="https://github.com/Yousef-Dev921/ImageIO-ICNS-ChunkLength-PoC"><img src="assets/finding-icns.svg" width="100%" alt="ImageIO: a 796-byte ICNS commits about 2.37 GiB to render a thumbnail. macOS 26.5, no longer reproduces on 27.0.1. Reported to Apple Product Security, closed as non-security."></a>
+## Open source
 
-## Things I build
+<a href="https://github.com/Yousef-Dev921/nameforge"><img src="assets/build-nameforge.svg" width="100%" alt="nameforge: print-ready 3D names in Arabic and Latin, exported as STL and 3MF, offline"></a>
+
+<a href="https://github.com/Yousef-Dev921/tajwal-360"><img src="assets/build-tajwal.svg" width="100%" alt="tajwal-360: a browser-based 360° virtual tour builder, Arabic and English, images stay on your device"></a>
+
+<a href="https://github.com/storytold/pdfcraft/pulls?q=is%3Apr+author%3AYousef-Dev921"><img src="assets/contrib-pdfcraft.svg" width="100%" alt="PdfCraft contributor: Arabic RTL text editing for an open source PDF editor with 24k stars"></a>
+
+## Also building
 
 <img src="assets/build-warqa.svg" width="100%" alt="warqa: offline PDF editor with first-class Arabic editing">
-
-<a href="https://github.com/storytold/pdfcraft/pulls?q=is%3Apr+author%3AYousef-Dev921"><img src="assets/contrib-pdfcraft.svg" width="100%" alt="PdfCraft contributor: Arabic RTL text editing for an open source PDF editor with 20k stars"></a>
 
 ## Stack
 
 ```toml
 [research]
+focus   = ["iOS", "macOS", "reverse engineering"]
 tools   = ["C", "Objective-C", "LLDB", "Python", "Shell"]
-jailbreak = ["Theos", "rootless tweaks", "Dopamine"]
 
 [apple]
-apps    = ["Swift", "SwiftUI", "Objective-C", "Firebase"]
+apps    = ["Swift", "SwiftUI", "Objective-C", "Theos"]
 
-[web]   # production ERP systems and private platforms
-stack   = ["Laravel", "Inertia", "React", "Filament", "Tailwind CSS", "PostgreSQL", "Vite"]
+[web]
+stack   = ["Laravel", "Inertia", "React", "Filament", "Tailwind CSS", "PostgreSQL"]
 langs   = ["PHP", "TypeScript", "Go"]
 
 [desktop]
-stack   = ["C#", ".NET (Windows)"]
+stack   = ["C#", ".NET", "Rust"]
 ```
-
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yousef-Dev921/Yousef-Dev921/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yousef-Dev921/Yousef-Dev921/output/snake-light.svg">
-  <img src="https://raw.githubusercontent.com/Yousef-Dev921/Yousef-Dev921/output/snake-dark.svg" width="100%" alt="Contribution graph being eaten by a snake">
-</picture>
