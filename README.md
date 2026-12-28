@@ -8,7 +8,7 @@
 
 ## About
 
-I'm Yousef, from Saudi Arabia. I research the security of Apple platforms (iOS and macOS) and I build software, from internal systems for organizations to open source tools of my own, many of them Arabic-first.
+I'm Yousef. I research the security of Apple platforms (iOS and macOS), and I build software across iOS, web and desktop, from internal systems for organizations to open source tools of my own.
 
 ## Security research
 
