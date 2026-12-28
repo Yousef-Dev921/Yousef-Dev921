@@ -14,6 +14,8 @@ I'm Yousef. I research the security of Apple platforms (iOS and macOS), and I bu
 
 <img src="assets/finding-cve.svg" width="100%" alt="CVE-2026-132431: an Apple iOS vulnerability reported to Apple Product Security. Fix in progress, details withheld until a fix ships.">
 
+<a href="https://github.com/Yousef-Dev921/Hisn"><img src="assets/build-hisn.svg" width="100%" alt="Hisn: a security tweak for rootless jailbreaks, with patches and mitigations for known iOS vulnerabilities"></a>
+
 <a href="https://github.com/Yousef-Dev921/Coretrust-IOS-History"><img src="assets/tool-coretrust.svg" width="100%" alt="Coretrust-IOS-History: a report on how TrollStore bypassed AMFI and CoreTrust for permanent sideloading, in English and Arabic"></a>
 
 ## Open source
